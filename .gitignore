@@ -1,1 +1,16 @@
+# Secrets: never upload API keys
+.env
+.env.*
+*.key
+secrets.*
 
+# Original class notebook, which contains a NASA API key
+Mini_Project4*.ipynb
+
+# Jupyter and Python leftovers
+.ipynb_checkpoints/
+__pycache__/
+
+# System files
+.DS_Store
+Thumbs.db
